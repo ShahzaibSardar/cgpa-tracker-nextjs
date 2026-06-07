@@ -8,3 +8,6 @@ Features:
 - Grade Prediction
 - Performance Chart
 - Local Storage Support
+
+Tech:
+- Next.js
